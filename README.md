@@ -4,7 +4,7 @@
 
 
 
-99% Bypassed Litespeed Server / 403 Forbidden
+<<99% Bypassed Litespeed Server / 403 Forbidden
 
 
 ➡️Bypass 403 Forbidden errors on web servers.
@@ -14,3 +14,5 @@
 ➡️Edit files directly from the web interface.
 ➡️View server information and directory listings.
 ➡️Access to common tools and utilities.
+>>>>>>>+HEAD
+ate README.md
